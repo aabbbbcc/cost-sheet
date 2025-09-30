@@ -1,0 +1,21 @@
+{
+  "items": [],
+  "rowCounter": 0,
+  "statistics": {
+    "totalItems": "0",
+    "avgTime": "0",
+    "maxTime": "0",
+    "totalCost": "0.00 ₼"
+  },
+  "uiState": {
+    "workTypeStates": []
+  },
+  "metadata": {
+    "timestamp": "2025-09-30T00:00:00.000Z",
+    "version": "2.0",
+    "totalRows": 0,
+    "hasEmptyState": true,
+    "pageTitle": "Agency Cost Sheet Creator",
+    "lastSaved": "Initial setup"
+  }
+}
